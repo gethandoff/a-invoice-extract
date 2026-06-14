@@ -5,7 +5,30 @@
 
 **Client hook:** *Stop hand-keying invoices into your accounting system.*
 
-![demo](docs/demo.gif) <!-- record a GIF of `streamlit run app.py` and drop it here -->
+### Example (real output)
+
+Running `python -m src.cli sample_data/verde_invoice.txt` against a messy text invoice
+returns clean, validated, import-ready data:
+
+```json
+{
+  "vendor": "Verde Landscaping",
+  "invoice_number": "2026-117",
+  "invoice_date": "2026-03-21",
+  "currency": "USD",
+  "line_items": [
+    { "description": "Spring cleanup (labor, 6 hrs)", "quantity": 6.0, "unit_price": 45.0, "amount": 270.0 },
+    { "description": "Mulch, hardwood (cu yd)",        "quantity": 8.0, "unit_price": 32.0, "amount": 256.0 },
+    { "description": "Seasonal flower planting",       "quantity": 1.0, "unit_price": 180.0, "amount": 180.0 }
+  ],
+  "subtotal": 706.0,
+  "tax": 47.66,
+  "total": 753.66
+}
+```
+
+> The same runs through a drag-and-drop Streamlit UI (`streamlit run app.py`), and on PDFs
+> and photos of invoices — Gemini reads them with vision.
 
 ## What it does
 
