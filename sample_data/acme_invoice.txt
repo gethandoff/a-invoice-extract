@@ -1,0 +1,22 @@
+ACME OFFICE SUPPLIES
+123 Warehouse Way, Springfield
+billing@acme-office.example
+
+INVOICE
+
+Invoice #: INV-2026-0042
+Date: May 14, 2026
+Bill To: Riverside Dental Clinic
+
+------------------------------------------------------------
+Item                              Qty   Unit Price   Amount
+------------------------------------------------------------
+Printer paper, A4 (case)            4       32.50    130.00
+Ballpoint pens (box of 50)          3       12.00     36.00
+Stapler, heavy duty                 2       18.75     37.50
+------------------------------------------------------------
+                                        Subtotal     203.50
+                                        Tax (7%)      14.25
+                                        TOTAL        217.75
+
+Payment due within 30 days. Thank you for your business.

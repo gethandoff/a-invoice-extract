@@ -1,0 +1,16 @@
+BlueWave Logistics LLC
+Invoice
+
+Number: BW-9981
+Issued: 2026-04-02
+Currency: USD
+Customer: Harbor Foods Co.
+
+Description                         Quantity   Unit Price   Line Total
+Pallet freight (zone 3)                    2       145.00       290.00
+Fuel surcharge                             1        38.50        38.50
+Liftgate service                           1        25.00        25.00
+
+Subtotal: 353.50
+Tax: 0.00
+Total Due: 353.50
